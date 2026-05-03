@@ -1,0 +1,499 @@
+{
+  "updated_at": "2026-05-03T14:11:11.595723Z",
+  "unit": "liter",
+  "fuel_type": "gasoline_95",
+  "countries": [
+    {
+      "iso3": "USA",
+      "country": "United States",
+      "currency": "USD",
+      "price_local": 0.95
+    },
+    {
+      "iso3": "CAN",
+      "country": "Canada",
+      "currency": "CAD",
+      "price_local": 1.74
+    },
+    {
+      "iso3": "MEX",
+      "country": "Mexico",
+      "currency": "MXN",
+      "price_local": 24.1
+    },
+    {
+      "iso3": "BRA",
+      "country": "Brazil",
+      "currency": "BRL",
+      "price_local": 6.72
+    },
+    {
+      "iso3": "ARG",
+      "country": "Argentina",
+      "currency": "ARS",
+      "price_local": 1180
+    },
+    {
+      "iso3": "GBR",
+      "country": "United Kingdom",
+      "currency": "GBP",
+      "price_local": 1.46
+    },
+    {
+      "iso3": "FRA",
+      "country": "France",
+      "currency": "EUR",
+      "price_local": 1.98
+    },
+    {
+      "iso3": "DEU",
+      "country": "Germany",
+      "currency": "EUR",
+      "price_local": 1.92
+    },
+    {
+      "iso3": "ESP",
+      "country": "Spain",
+      "currency": "EUR",
+      "price_local": 1.81
+    },
+    {
+      "iso3": "ITA",
+      "country": "Italy",
+      "currency": "EUR",
+      "price_local": 1.93
+    },
+    {
+      "iso3": "NLD",
+      "country": "Netherlands",
+      "currency": "EUR",
+      "price_local": 2.07
+    },
+    {
+      "iso3": "BEL",
+      "country": "Belgium",
+      "currency": "EUR",
+      "price_local": 1.87
+    },
+    {
+      "iso3": "CHE",
+      "country": "Switzerland",
+      "currency": "CHF",
+      "price_local": 1.89
+    },
+    {
+      "iso3": "AUT",
+      "country": "Austria",
+      "currency": "EUR",
+      "price_local": 1.79
+    },
+    {
+      "iso3": "SWE",
+      "country": "Sweden",
+      "currency": "SEK",
+      "price_local": 19.1
+    },
+    {
+      "iso3": "NOR",
+      "country": "Norway",
+      "currency": "NOK",
+      "price_local": 24.5
+    },
+    {
+      "iso3": "DNK",
+      "country": "Denmark",
+      "currency": "DKK",
+      "price_local": 15.8
+    },
+    {
+      "iso3": "FIN",
+      "country": "Finland",
+      "currency": "EUR",
+      "price_local": 2.02
+    },
+    {
+      "iso3": "POL",
+      "country": "Poland",
+      "currency": "PLN",
+      "price_local": 6.54
+    },
+    {
+      "iso3": "CZE",
+      "country": "Czech Republic",
+      "currency": "CZK",
+      "price_local": 39.5
+    },
+    {
+      "iso3": "HUN",
+      "country": "Hungary",
+      "currency": "HUF",
+      "price_local": 640
+    },
+    {
+      "iso3": "ROU",
+      "country": "Romania",
+      "currency": "RON",
+      "price_local": 7.35
+    },
+    {
+      "iso3": "BGR",
+      "country": "Bulgaria",
+      "currency": "BGN",
+      "price_local": 2.84
+    },
+    {
+      "iso3": "GRC",
+      "country": "Greece",
+      "currency": "EUR",
+      "price_local": 2.05
+    },
+    {
+      "iso3": "PRT",
+      "country": "Portugal",
+      "currency": "EUR",
+      "price_local": 1.89
+    },
+    {
+      "iso3": "IRL",
+      "country": "Ireland",
+      "currency": "EUR",
+      "price_local": 1.96
+    },
+    {
+      "iso3": "UKR",
+      "country": "Ukraine",
+      "currency": "UAH",
+      "price_local": 58.3
+    },
+    {
+      "iso3": "RUS",
+      "country": "Russia",
+      "currency": "RUB",
+      "price_local": 59.4
+    },
+    {
+      "iso3": "TUR",
+      "country": "Turkey",
+      "currency": "TRY",
+      "price_local": 43.8
+    },
+    {
+      "iso3": "ISR",
+      "country": "Israel",
+      "currency": "ILS",
+      "price_local": 7.22
+    },
+    {
+      "iso3": "SAU",
+      "country": "Saudi Arabia",
+      "currency": "SAR",
+      "price_local": 2.33
+    },
+    {
+      "iso3": "ARE",
+      "country": "United Arab Emirates",
+      "currency": "AED",
+      "price_local": 2.98
+    },
+    {
+      "iso3": "QAT",
+      "country": "Qatar",
+      "currency": "QAR",
+      "price_local": 2.1
+    },
+    {
+      "iso3": "KWT",
+      "country": "Kuwait",
+      "currency": "KWD",
+      "price_local": 0.29
+    },
+    {
+      "iso3": "OMN",
+      "country": "Oman",
+      "currency": "OMR",
+      "price_local": 0.24
+    },
+    {
+      "iso3": "BHR",
+      "country": "Bahrain",
+      "currency": "BHD",
+      "price_local": 0.2
+    },
+    {
+      "iso3": "EGY",
+      "country": "Egypt",
+      "currency": "EGP",
+      "price_local": 15.5
+    },
+    {
+      "iso3": "MAR",
+      "country": "Morocco",
+      "currency": "MAD",
+      "price_local": 14.7
+    },
+    {
+      "iso3": "DZA",
+      "country": "Algeria",
+      "currency": "DZD",
+      "price_local": 45
+    },
+    {
+      "iso3": "TUN",
+      "country": "Tunisia",
+      "currency": "TND",
+      "price_local": 2.6
+    },
+    {
+      "iso3": "ZAF",
+      "country": "South Africa",
+      "currency": "ZAR",
+      "price_local": 24.9
+    },
+    {
+      "iso3": "NGA",
+      "country": "Nigeria",
+      "currency": "NGN",
+      "price_local": 980
+    },
+    {
+      "iso3": "KEN",
+      "country": "Kenya",
+      "currency": "KES",
+      "price_local": 183
+    },
+    {
+      "iso3": "ETH",
+      "country": "Ethiopia",
+      "currency": "ETB",
+      "price_local": 88
+    },
+    {
+      "iso3": "GHA",
+      "country": "Ghana",
+      "currency": "GHS",
+      "price_local": 16.2
+    },
+    {
+      "iso3": "IND",
+      "country": "India",
+      "currency": "INR",
+      "price_local": 102
+    },
+    {
+      "iso3": "PAK",
+      "country": "Pakistan",
+      "currency": "PKR",
+      "price_local": 289
+    },
+    {
+      "iso3": "BGD",
+      "country": "Bangladesh",
+      "currency": "BDT",
+      "price_local": 129
+    },
+    {
+      "iso3": "LKA",
+      "country": "Sri Lanka",
+      "currency": "LKR",
+      "price_local": 365
+    },
+    {
+      "iso3": "NPL",
+      "country": "Nepal",
+      "currency": "NPR",
+      "price_local": 172
+    },
+    {
+      "iso3": "CHN",
+      "country": "China",
+      "currency": "CNY",
+      "price_local": 8.4
+    },
+    {
+      "iso3": "JPN",
+      "country": "Japan",
+      "currency": "JPY",
+      "price_local": 182
+    },
+    {
+      "iso3": "KOR",
+      "country": "South Korea",
+      "currency": "KRW",
+      "price_local": 1680
+    },
+    {
+      "iso3": "SGP",
+      "country": "Singapore",
+      "currency": "SGD",
+      "price_local": 3.1
+    },
+    {
+      "iso3": "MYS",
+      "country": "Malaysia",
+      "currency": "MYR",
+      "price_local": 3.05
+    },
+    {
+      "iso3": "THA",
+      "country": "Thailand",
+      "currency": "THB",
+      "price_local": 45
+    },
+    {
+      "iso3": "VNM",
+      "country": "Vietnam",
+      "currency": "VND",
+      "price_local": 24500
+    },
+    {
+      "iso3": "IDN",
+      "country": "Indonesia",
+      "currency": "IDR",
+      "price_local": 15500
+    },
+    {
+      "iso3": "PHL",
+      "country": "Philippines",
+      "currency": "PHP",
+      "price_local": 71
+    },
+    {
+      "iso3": "AUS",
+      "country": "Australia",
+      "currency": "AUD",
+      "price_local": 2.14
+    },
+    {
+      "iso3": "NZL",
+      "country": "New Zealand",
+      "currency": "NZD",
+      "price_local": 2.33
+    },
+    {
+      "iso3": "KAZ",
+      "country": "Kazakhstan",
+      "currency": "KZT",
+      "price_local": 295
+    },
+    {
+      "iso3": "UZB",
+      "country": "Uzbekistan",
+      "currency": "UZS",
+      "price_local": 13200
+    },
+    {
+      "iso3": "AZE",
+      "country": "Azerbaijan",
+      "currency": "AZN",
+      "price_local": 1.7
+    },
+    {
+      "iso3": "ARM",
+      "country": "Armenia",
+      "currency": "AMD",
+      "price_local": 470
+    },
+    {
+      "iso3": "GEO",
+      "country": "Georgia",
+      "currency": "GEL",
+      "price_local": 3.2
+    },
+    {
+      "iso3": "MDA",
+      "country": "Moldova",
+      "currency": "MDL",
+      "price_local": 25
+    },
+    {
+      "iso3": "SRB",
+      "country": "Serbia",
+      "currency": "RSD",
+      "price_local": 205
+    },
+    {
+      "iso3": "HRV",
+      "country": "Croatia",
+      "currency": "EUR",
+      "price_local": 1.67
+    },
+    {
+      "iso3": "SVK",
+      "country": "Slovakia",
+      "currency": "EUR",
+      "price_local": 1.76
+    },
+    {
+      "iso3": "SVN",
+      "country": "Slovenia",
+      "currency": "EUR",
+      "price_local": 1.59
+    },
+    {
+      "iso3": "LTU",
+      "country": "Lithuania",
+      "currency": "EUR",
+      "price_local": 1.62
+    },
+    {
+      "iso3": "LVA",
+      "country": "Latvia",
+      "currency": "EUR",
+      "price_local": 1.71
+    },
+    {
+      "iso3": "EST",
+      "country": "Estonia",
+      "currency": "EUR",
+      "price_local": 1.84
+    },
+    {
+      "iso3": "CHL",
+      "country": "Chile",
+      "currency": "CLP",
+      "price_local": 1320
+    },
+    {
+      "iso3": "COL",
+      "country": "Colombia",
+      "currency": "COP",
+      "price_local": 4250
+    },
+    {
+      "iso3": "PER",
+      "country": "Peru",
+      "currency": "PEN",
+      "price_local": 4.95
+    },
+    {
+      "iso3": "URY",
+      "country": "Uruguay",
+      "currency": "UYU",
+      "price_local": 78
+    },
+    {
+      "iso3": "PRY",
+      "country": "Paraguay",
+      "currency": "PYG",
+      "price_local": 7200
+    },
+    {
+      "iso3": "BOL",
+      "country": "Bolivia",
+      "currency": "BOB",
+      "price_local": 5.4
+    },
+    {
+      "iso3": "ECU",
+      "country": "Ecuador",
+      "currency": "USD",
+      "price_local": 0.74
+    },
+    {
+      "iso3": "VEN",
+      "country": "Venezuela",
+      "currency": "VES",
+      "price_local": 49
+    }
+  ]
+}
